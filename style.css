@@ -1,0 +1,39 @@
+body {
+    background-color: #f8f9fa;
+    font-family: sans-serif;
+}
+
+.post-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.btn-pastel-green {
+    background-color: #06144a !important;
+    color: #f7fcf9 !important;
+    border: 1px solid #020111 !important;
+}
+
+.btn-pastel-green:hover {
+    background-color: #1c188a !important;
+}
+
+.btn-pastel-red {
+    background-color: #189d94 !important;
+    color: #fcf9fa !important;
+    border: 1px solid #115b72 !important;
+}
+
+.btn-pastel-red:hover {
+    background-color: #195181 !important;
+}
+
+.comment-box {
+    display: none;
+    background-color: #ffffff;
+    color: #333;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-left: 5px solid #2787e1;
+}
